@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Task Manager</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <header>
+      <div>
+        <h1>Task Manager</h1>
+        <p>Student ID: <span id="student-id">73399</span></p>
+      </div>
+      <a id="contribution-link" href="contribution.html">Team Contribution &rarr;</a>
+    </header>
+
+    <div id="status-message" role="status" aria-live="polite"></div>
+
+    <section class="card">
+      <h2 id="form-heading">Add Task</h2>
+      <form id="task-form">
+        <input type="hidden" id="edit-task-id" value="" />
+        <div class="field">
+          <label for="task-title">Title</label>
+          <input type="text" id="task-title" placeholder="Enter task title" required />
+        </div>
+        <div class="field">
+          <label for="task-description">Description</label>
+          <textarea id="task-description" placeholder="Enter task description (optional)"></textarea>
+        </div>
+        <div class="form-actions">
+          <button type="submit" id="task-submit">Add Task</button>
+          <button type="button" id="cancel-edit" class="secondary hidden">Cancel</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>Tasks</h2>
+      <div id="task-list"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
